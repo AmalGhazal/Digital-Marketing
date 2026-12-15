@@ -495,3 +495,4 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12
 /* "no AI" label */
 .noai-note { margin: 14px 0 0; font-size: .9rem; opacity: .9; max-width: 46ch; }
 .noai { display: inline-block; margin-right: 6px; padding: 4px 10px; border-radius: 999px; background: var(--c-accent, var(--lime)); color: var(--c-accent-ink, var(--ink)); font-weight: 800; font-size: .74rem; letter-spacing: .04em; text-transform: uppercase; }
+.platform.team { background: var(--peach); color: #9A3D12; }
