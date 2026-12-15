@@ -491,3 +491,7 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12
 .web-sticky { position: sticky; top: max(90px, calc(50vh - 330px)); overflow: clip; padding: 10px 0 20px; }
 .web-track { will-change: transform; }
 @media (max-width: 900px) { .web-sticky { position: static; } }
+
+/* "no AI" label */
+.noai-note { margin: 14px 0 0; font-size: .9rem; opacity: .9; max-width: 46ch; }
+.noai { display: inline-block; margin-right: 6px; padding: 4px 10px; border-radius: 999px; background: var(--c-accent, var(--lime)); color: var(--c-accent-ink, var(--ink)); font-weight: 800; font-size: .74rem; letter-spacing: .04em; text-transform: uppercase; }

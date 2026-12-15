@@ -11,8 +11,8 @@
      ------------------------------------------------------------------ */
   var ibb = 'https://i.ibb.co/', pi = 'https://i.postimg.cc/';
   var CLIENTS = [
-    { name: 'Bun Riot', tags: ['Brand book', 'Packaging', 'Social', 'AI video'], did: 'Brand book, packaging, social posts and reels for a smash burger restaurant.',
-      imgs: ['assets/img/bunriot-still-1.webp', 'assets/img/bunriot-still-2.webp', 'assets/img/bunriot-still-3.webp', 'assets/img/bunriot-still-4.webp', 'assets/img/bunriot-still-6.webp'] },
+    { name: 'Bun Riot', tags: ['Brand book · no AI', 'Packaging', 'Social', 'AI video'], did: 'Brand book designed by hand with no AI, plus packaging, social posts and reels for a smash burger restaurant.',
+      imgs: ['assets/img/bunriot-book-01.webp', 'assets/img/bunriot-book-02.webp', 'assets/img/bunriot-book-04.webp', 'assets/img/bunriot-book-05.webp', 'assets/img/bunriot-book-10.webp', 'assets/img/bunriot-book-12.webp', 'assets/img/bunriot-still-1.webp', 'assets/img/bunriot-still-2.webp', 'assets/img/bunriot-still-3.webp', 'assets/img/bunriot-still-4.webp', 'assets/img/bunriot-still-6.webp'] },
     { name: '88 Agency', tags: ['Brand guidelines', 'Social posts'], did: 'Brand guidelines and an Arabic social launch series.',
       imgs: ['assets/img/agency88-lion.webp', 'assets/img/agency88-keys.webp', 'assets/img/agency88-socket-a.webp', 'assets/img/agency88-socket-b.webp', 'assets/img/agency88-guidelines.webp'] },
     { name: 'Crescent Juice', tags: ['Social campaign', 'Stories', 'AI reel'], did: 'Feature posts, stories and an AI reel for real mango juice.',
@@ -37,6 +37,7 @@
 
   var gd = function (id) { return 'https://drive.google.com/file/d/' + id + '/view?usp=sharing'; };
   var BOOKS = [
+    { tag: 'Brand book · No AI', name: 'Bun Riot', sub: 'Logo, colours, type, moodboard, packaging. Designed by hand in Affinity', img: 'assets/img/bunriot-book-01.webp', links: [['Full PDF', 'assets/pdf/bun-riot-brand-book.pdf']] },
     { tag: 'Logo & brand book', name: 'eVisa Dubai', sub: 'Logo, colours, typography, graphic system, applications', img: 'assets/img/evisa-dubai.jpg', links: [['Full PDF', gd('1n6VmDOjKgDJo2Zwoe1r6UMnhSk2H4OdQ')]] },
     { tag: 'Logo & brand book', name: 'EKARAJ', sub: 'Logo, colours, typography, photography, voice and tone', img: 'assets/img/ekaraj.jpg', links: [['Full PDF', gd('1wChyrJTFQzotsrEVtj_hr0-HQ1Sb8D2V')]] },
     { tag: 'Brand book', name: 'nawa', sub: 'Logo, colours, bilingual type, seed motif, voice', img: 'assets/img/nawa.jpg', links: [['Full PDF', gd('1Ka0kJWYwNT8ZRgX0fg1bFNcYc-YoQvFS')], ['Guideline (2)', gd('1pTG0gL8KHbsnE4orlkUn7b2h5LdkA21z')]] },
