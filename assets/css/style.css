@@ -530,3 +530,5 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12
   .reel-ui .sound { width: 28px; height: 28px; font-size: .7rem; }
   .reel-hint { display: none; }
 }
+.case.khat { --c-bg: #3A4560; --c-accent: #E9C9A0; --c-accent-ink: #2A2118; }
+.case.khat .case-media { background: #F4EFE8; }
