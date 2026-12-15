@@ -77,18 +77,26 @@
   function showClient(i) {
     var c = CLIENTS[i];
     $$('.chip', chips).forEach(function (b, k) { b.classList.toggle('active', k === i); b.setAttribute('aria-selected', k === i); });
+    var sl = $('#clientSelect'); if (sl) sl.value = i;
     var site = c.site ? '<a class="client-site-link" href="' + c.site.url + '" target="_blank" rel="noopener"><img src="' + c.site.img + '" alt="" loading="lazy">Visit ' + esc(c.site.label) + ' ↗</a>' : '';
     panel.innerHTML = '<div class="client-panel panel-anim"><div class="client-top"><div class="client-meta"><h3>' + esc(c.name) + '</h3><p>' + esc(c.did) + '</p><div class="case-tags">' +
       c.tags.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div></div>' + site + '</div><div class="hgal-wrap"><button class="hgal-btn prev" aria-label="Scroll left">‹</button><div class="hgal">' +
       c.imgs.map(function (src, k) { return '<figure class="zoom"><img src="' + src + '" alt="' + esc(c.name) + ' design ' + (k + 1) + '" loading="lazy" draggable="false"></figure>'; }).join('') +
-      '</div><button class="hgal-btn next" aria-label="Scroll right">›</button></div><p class="hgal-count">' + c.imgs.length + ' designs · drag or use the arrows</p></div>';
+      '</div><button class="hgal-btn next" aria-label="Scroll right">›</button></div><p class="hgal-count">' + c.imgs.length + ' designs · drag or use the arrows</p>' + (c.imgs.length > 6 ? '<button class="hgal-more" type="button">Show all ' + c.imgs.length + ' designs</button>' : '') + '</div>';
     var g = $('.hgal', panel);
     $('.hgal-btn.prev', panel).addEventListener('click', function () { g.scrollBy({ left: -g.clientWidth * .8, behavior: 'smooth' }); });
     $('.hgal-btn.next', panel).addEventListener('click', function () { g.scrollBy({ left: g.clientWidth * .8, behavior: 'smooth' }); });
     dragScroll(g);
+    var more = $('.hgal-more', panel);
+    if (more) more.addEventListener('click', function () { var on = g.classList.toggle('all'); more.textContent = on ? 'Show less' : 'Show all ' + c.imgs.length + ' designs'; });
   }
   chips.innerHTML = CLIENTS.map(function (c, i) { return '<button class="chip" role="tab" data-i="' + i + '">' + esc(c.name) + '</button>'; }).join('');
   chips.addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (b) showClient(+b.dataset.i); });
+  var sel = $('#clientSelect');
+  if (sel) {
+    sel.innerHTML = CLIENTS.map(function (c, i) { return '<option value="' + i + '">' + esc(c.name) + '</option>'; }).join('');
+    sel.addEventListener('change', function () { showClient(+sel.value); });
+  }
   showClient(0);
 
   // books
@@ -248,6 +256,7 @@
     svcRows.forEach(function (x) { x.classList.toggle('active', x === r); });
     if (!svcCard) return;
     svcCard.classList.add('swap'); svcCard.style.background = getComputedStyle(r).getPropertyValue('--c');
+    svcCard.classList.toggle('is-site', r.hasAttribute('data-site'));
     setTimeout(function () { svcImg.src = r.dataset.img; svcNum.textContent = $('.n', r).textContent; svcCard.classList.remove('swap'); }, 220);
   }
   svcRows.forEach(function (r) {
