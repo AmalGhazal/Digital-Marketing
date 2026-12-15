@@ -62,8 +62,8 @@
     { url: 'cupzi.net', href: 'https://cupzi.net/', img: pi + 'rpZvYtGr/Screenshot-2026-09-22-233023.png', title: 'Cupzi: paper cups & tableware', text: 'Bilingual Shopify store with nine cup patterns, Liquid edited directly with Cursor and Claude.', p: 'Shopify' },
     { url: 'nahleh.net', href: 'https://nahleh.net/', img: pi + 'g0tfB6yj/Screenshot-2026-09-22-232834.png', title: 'Nahleh: movement & wellness', text: 'Arabic-first store for orthopedic and wellness products, with local payments and WhatsApp ordering.', p: 'Shopify' },
     { url: 'raizn.com/nawa-ar', href: 'https://raizn.com/nawa-ar', img: pi + 'bvVKF20G/Screenshot-2026-09-22-232853.png', title: 'Nawa: AI employee, by Raizn', text: 'Arabic landing page with the onboarding journey, pricing and a savings calculator.', p: 'Webflow' },
-    { url: 'gallerykhat.com', href: 'https://gallerykhat.com/', img: 'assets/img/site-gallerykhat.webp', title: 'Khat Gallery', text: 'Website for an Arabic calligraphy and art gallery. Built with a team.', p: 'Team project' },
-    { url: 'fursanmedia.com', href: 'https://fursanmedia.com/', img: 'assets/img/site-fursanmedia.webp', title: 'Fursan Media', text: 'Website for a media and marketing company. Built with a team.', p: 'Team project' },
+    { url: 'gallerykhat.com', href: 'https://gallerykhat.com/', img: 'assets/img/site-gallerykhat.webp', title: 'Khat Gallery', text: 'Online store for gifts, perfumes and home accessories, shipping across the GCC. Built with a team.', p: 'Team project' },
+    { url: 'fursanmedia.com', href: 'https://fursanmedia.com/', img: 'assets/img/site-fursanmedia.webp', title: 'Fursan Media', text: 'Site for a sports marketing agency that grows academies, tournaments and athletic brands. Built with a team.', p: 'Team project' },
     { url: 'raizn.com', href: 'https://raizn.com/', img: pi + 'hGZH378X/Screenshot-2026-09-22-232938.png', title: 'Raizn: growth agency', text: 'Main marketing site for Raizn\'s AI-driven growth offering.', p: 'Webflow' },
   ];
 
