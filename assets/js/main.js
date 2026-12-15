@@ -40,12 +40,10 @@
     { tag: 'Brand book · No AI', name: 'Bun Riot', sub: 'Logo, colours, type, moodboard, packaging. Designed by hand in Affinity', img: 'assets/img/bunriot-book-01.webp', links: [['Full PDF', 'assets/pdf/bun-riot-brand-book.pdf']] },
     { tag: 'Logo & brand book', name: 'eVisa Dubai', sub: 'Logo, colours, typography, graphic system, applications', img: 'assets/img/evisa-dubai.jpg', links: [['Full PDF', gd('1n6VmDOjKgDJo2Zwoe1r6UMnhSk2H4OdQ')]] },
     { tag: 'Logo & brand book', name: 'EKARAJ', sub: 'Logo, colours, typography, photography, voice and tone', img: 'assets/img/ekaraj.jpg', links: [['Full PDF', gd('1wChyrJTFQzotsrEVtj_hr0-HQ1Sb8D2V')]] },
-    { tag: 'Brand book', name: 'nawa', sub: 'Logo, colours, bilingual type, seed motif, voice', img: 'assets/img/nawa.jpg', links: [['Full PDF', gd('1Ka0kJWYwNT8ZRgX0fg1bFNcYc-YoQvFS')], ['Guideline (2)', gd('1pTG0gL8KHbsnE4orlkUn7b2h5LdkA21z')]] },
     { tag: 'Logo concepts', name: 'One of One', sub: 'Four logo concepts, then a second round', img: 'assets/img/one-of-one.jpg', links: [['Full PDF', gd('1K4aMKpzOTH-Q15ne2j-Peo9zV_tOBwbx')]] },
     { tag: 'Logo exploration', name: 'Ayrax.io', sub: 'Ten logomarks across colour palettes', img: 'assets/img/ayrax-io.jpg', links: [['Full PDF', gd('1uq_mA9EXjq1ZvhyViDJ0If3q1uxOAZ7b')]] },
     { tag: 'Packaging', name: 'Vitella', sub: 'Print-ready box designs for four products', img: 'assets/img/vitella.jpg', links: [['Full PDF', gd('1_7mMOk5l-kzqEz_PJxIMcZZbHB1650B6')]] },
     { tag: 'Company profile', name: 'Raizn', sub: 'Seventeen-page company profile design', img: 'assets/img/raizn-company-profile.jpg', links: [['Full PDF', gd('1nawaJEQ3ZX8L_UkusX5Kmm2oIRAnP-NN')]] },
-    { tag: 'Brand guidelines', name: '88 Agency', sub: 'Logo, colours, type and social templates', img: 'assets/img/agency88-guidelines.webp', links: [['Full PDF', gd('1n9UtF9k5b4ZO5_8EJNmImjFPoxjdL_dG')]] },
     { tag: 'Brand book', name: 'Banqy', sub: 'Logo, brand system and identity files', img: 'assets/img/banqy-brand.jpg', links: [['Brand kit', gd('1IGLRPI80RJMFOJNV4Rg4jzI8M_dWcSI3')], ['Identity', gd('1rG7oYmS08M6PoaWRKxfJBMfYGPq4yFv1')]] }
   ];
 
@@ -64,8 +62,9 @@
     { url: 'cupzi.net', href: 'https://cupzi.net/', img: pi + 'rpZvYtGr/Screenshot-2026-09-22-233023.png', title: 'Cupzi: paper cups & tableware', text: 'Bilingual Shopify store with nine cup patterns, Liquid edited directly with Cursor and Claude.', p: 'Shopify' },
     { url: 'nahleh.net', href: 'https://nahleh.net/', img: pi + 'g0tfB6yj/Screenshot-2026-09-22-232834.png', title: 'Nahleh: movement & wellness', text: 'Arabic-first store for orthopedic and wellness products, with local payments and WhatsApp ordering.', p: 'Shopify' },
     { url: 'raizn.com/nawa-ar', href: 'https://raizn.com/nawa-ar', img: pi + 'bvVKF20G/Screenshot-2026-09-22-232853.png', title: 'Nawa: AI employee, by Raizn', text: 'Arabic landing page with the onboarding journey, pricing and a savings calculator.', p: 'Webflow' },
+    { url: 'gallerykhat.com', href: 'https://gallerykhat.com/', img: 'assets/img/site-gallerykhat.webp', title: 'Khat Gallery', text: 'Website for an Arabic calligraphy and art gallery. Built with a team.', p: 'Team project' },
+    { url: 'fursanmedia.com', href: 'https://fursanmedia.com/', img: 'assets/img/site-fursanmedia.webp', title: 'Fursan Media', text: 'Website for a media and marketing company. Built with a team.', p: 'Team project' },
     { url: 'raizn.com', href: 'https://raizn.com/', img: pi + 'hGZH378X/Screenshot-2026-09-22-232938.png', title: 'Raizn: growth agency', text: 'Main marketing site for Raizn\'s AI-driven growth offering.', p: 'Webflow' },
-    { url: 'adan.care', href: 'https://adan.care/', img: pi + 'TPNZHWjW/Screenshot-2026-09-22-233001.png', title: 'adan.care: personal care store', text: 'Bilingual WooCommerce store, built with Elementor and tuned for Core Web Vitals.', p: 'WordPress' }
   ];
 
   /* ------------------------------------------------------------------
@@ -106,7 +105,7 @@
 
   // websites
   $('#webTrack').innerHTML = WEBS.map(function (w) {
-    return '<article class="web-card"><div class="browser"><i></i><i></i><i></i><span>' + esc(w.url) + '</span></div><div class="web-shot"><img src="' + w.img + '" alt="' + esc(w.title) + '" loading="lazy"></div><div class="web-body"><span class="platform ' + w.p.toLowerCase() + '">' + w.p + '</span><h4>' + esc(w.title) + '</h4><p>' + esc(w.text) + '</p><a class="btn btn-solid" href="' + w.href + '" target="_blank" rel="noopener">Visit site <span class="arr">→</span></a></div></article>';
+    return '<article class="web-card"><div class="browser"><i></i><i></i><i></i><span>' + esc(w.url) + '</span></div><div class="web-shot"><img src="' + w.img + '" alt="' + esc(w.title) + '" loading="lazy"></div><div class="web-body"><span class="platform ' + w.p.toLowerCase().split(' ')[0] + '">' + w.p + '</span><h4>' + esc(w.title) + '</h4><p>' + esc(w.text) + '</p><a class="btn btn-solid" href="' + w.href + '" target="_blank" rel="noopener">Visit site <span class="arr">→</span></a></div></article>';
   }).join('');
 
   /* ------------------------------------------------------------------
