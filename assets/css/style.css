@@ -519,16 +519,25 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12
   .hgal-count { display: none; }
   .hgal-more { display: block; width: 100%; margin-top: 14px; padding: 14px; border-radius: 999px; border: 2px solid var(--ink); background: transparent; font-weight: 700; cursor: pointer; }
 
-  /* reels: a 2-column grid instead of a sideways row */
-  .reel-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; overflow: visible; padding: 10px 16px 20px; cursor: default; }
-  .reel { width: auto; }
-  .reel:nth-child(even) .reel-phone { transform: none; }
-  .reel-phone { border-width: 4px; border-radius: 20px; }
-  .reel-phone::before { display: none; }
-  .reel-ui { padding: 40px 10px 10px; }
-  .reel-ui b { font-size: .78rem; }
-  .reel-ui .sound { width: 28px; height: 28px; font-size: .7rem; }
-  .reel-hint { display: none; }
 }
 .case.khat { --c-bg: #3A4560; --c-accent: #E9C9A0; --c-accent-ink: #2A2118; }
 .case.khat .case-media { background: #F4EFE8; }
+
+/* ---------- mobile polish ---------- */
+@media (max-width: 700px) {
+  /* hero: the three short lines flow side by side */
+  .hero h1 { font-size: calc((100vw - 36px) / 10.3); line-height: 1.05; display: flex; flex-wrap: wrap; column-gap: .2em; }
+  .hero h1 .line { display: block; }
+
+  /* reels: sideways scroll, one and a bit per screen */
+  .reel-row { padding: 10px 20px 36px; gap: 14px; scroll-padding-left: 20px; }
+  .reel { width: 62vw; }
+  .reel-hint { display: block; margin-top: 0; }
+
+  /* contact: dark card with a softer glow in one corner, so text stays readable */
+  .contact-box { border-radius: 28px; padding: 44px 26px; }
+  .contact-box::before { width: 340px; height: 340px; right: -170px; top: -150px; opacity: .45; filter: blur(50px); }
+  .contact-box::after { content: ""; position: absolute; width: 260px; height: 260px; left: -150px; bottom: -150px; border-radius: 50%; background: var(--grad); filter: blur(60px); opacity: .3; pointer-events: none; }
+  .contact-box h2 em.grad-text { background: linear-gradient(90deg, #FF8AC4, #FFB27A); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .big-mail { font-size: min(1.15rem, 5vw); word-break: normal; overflow-wrap: anywhere; }
+}
