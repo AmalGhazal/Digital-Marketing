@@ -27,8 +27,6 @@
       imgs: [ibb + 'bMC3NS7c/profile.png', ibb + 'RppgLJ8f/nahleh-creatives-1.png', ibb + 'XZssHDW7/nahleh-creatives-2.png', ibb + 'cKTsW0zz/nahleh-creatives-3.png', ibb + 'PsG5QG88/nahleh-creatives-4.png', ibb + 'kghTd7n9/nahleh-creatives.png', ibb + 'S41HCx6b/2.png', ibb + '39YLWk6S/3.png', ibb + '4RxftZm3/4.png', ibb + 'Txy0R6cz/5.png', ibb + 'N6042R6Q/6.png', ibb + 'cSjWn4Qd/7.png', ibb + 'SwmT2yDF/13.png', ibb + 'rfvrsnTm/14.png', ibb + 'd0yg0cn0/15.png', ibb + 'v6XcDXzX/16.png', ibb + 'LdZmcXmf/17.png'] },
     { name: 'Travel Kit', tags: ['Designs', 'Media plan', 'Posting'], did: 'The designs, media plan and social media posting.',
       imgs: ['assets/img/travelkit-b.webp', ibb + 'tMnrXmC5/2-slide-2.png', 'assets/img/travelkit-d.webp', ibb + 'Nng79t28/1.png', 'assets/img/travelkit-a.webp', 'assets/img/travelkit-c.webp', ibb + '2LR8XLm/TRAVELKIT-CUPZI.png'] },
-    { name: 'Just Loofah', tags: ['Designs'], did: 'Carousel designs.',
-      imgs: [ibb + 'VcKTpXVC/1-slide-1.png', ibb + 'hxH4bdSD/1-slide-2.png', ibb + 'Hf7YH8Z6/1-slide-3.png', ibb + 'rCM6Y4G/2-slide-1.png', ibb + 'zVvsg3bV/2-slide-2.png', ibb + 'svqG4VnP/2-slide-3.png'] },
     { name: 'Consul Gate', tags: ['Designs'], did: 'Social designs.',
       imgs: [ibb + 'sdWGYWTF/Consul-Gate-2.png', ibb + 'ks2tqmMf/Consul-Gate-3.png', ibb + 'Mk0TkdSD/Consul-Gate-4.png', ibb + 'ym2SRNFy/Consul-Gate-5.png', ibb + '0jyD6fV1/Consul-Gate-6.png'] },
     { name: 'Aamer Logistics', tags: ['Designs'], did: 'Social designs.',
@@ -55,7 +53,6 @@
     { src: 'qabbeh-2', title: 'Stitch by stitch', brand: 'Qabbeh' },
     { src: 'juice-mango', title: 'From nature\'s finest mangoes', brand: 'Crescent Juice' },
     { src: 'bunriot-2', title: 'Good food, bad manners', brand: 'Bun Riot' },
-    { src: 'reel-b', title: 'First order offer', brand: 'Just Loofah' },
     { src: 'bunriot-3', title: 'Photoshoot cut', brand: 'Bun Riot' },
     { src: 'reel-c', title: 'Points & rewards', brand: 'Promo reel' },
     { src: 'reel-a', title: 'Orchard at sunrise', brand: 'AI video' }
