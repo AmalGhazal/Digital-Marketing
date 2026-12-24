@@ -13,6 +13,8 @@
   var CLIENTS = [
     { name: 'Bun Riot', tags: ['Brand book · no AI', 'Packaging', 'Social', 'AI video'], did: 'Brand book designed by hand with no AI, plus packaging, social posts and reels for a smash burger restaurant.',
       imgs: ['assets/img/bunriot-book-01.webp', 'assets/img/bunriot-book-02.webp', 'assets/img/bunriot-book-04.webp', 'assets/img/bunriot-book-05.webp', 'assets/img/bunriot-book-10.webp', 'assets/img/bunriot-book-12.webp', 'assets/img/bunriot-still-1.webp', 'assets/img/bunriot-still-2.webp', 'assets/img/bunriot-still-3.webp', 'assets/img/bunriot-still-4.webp', 'assets/img/bunriot-still-6.webp'] },
+    { name: 'Qabbeh', tags: ['Logo', 'Brand book', 'Packaging', 'Instagram', 'AI video'], did: 'Logo, brand book, packaging, Instagram posts, highlight covers and reels for a Palestinian embroidery brand.',
+      imgs: ['assets/img/qabbeh-gown.webp', 'assets/img/qabbeh-book.webp', 'assets/img/qabbeh-homeland.webp', 'assets/img/qabbeh-what.webp', 'assets/img/qabbeh-logos.webp', 'assets/img/qabbeh-heirloom.webp', 'assets/img/qabbeh-pattern.webp', 'assets/img/qabbeh-packaging.webp', 'assets/img/qabbeh-order.webp', 'assets/img/qabbeh-highlights.webp'] },
     { name: '88 Agency', tags: ['Brand guidelines', 'Social posts'], did: 'Brand guidelines and an Arabic social launch series.',
       imgs: ['assets/img/agency88-lion.webp', 'assets/img/agency88-keys.webp', 'assets/img/agency88-socket-a.webp', 'assets/img/agency88-socket-b.webp', 'assets/img/agency88-guidelines.webp'] },
     { name: 'Crescent Juice', tags: ['Social campaign', 'Stories', 'AI reel'], did: 'Feature posts, stories and an AI reel for real mango juice.',
@@ -38,10 +40,10 @@
   var gd = function (id) { return 'https://drive.google.com/file/d/' + id + '/view?usp=sharing'; };
   var BOOKS = [
     { tag: 'Brand book · No AI', name: 'Bun Riot', sub: 'Logo, colours, type, moodboard, packaging. Designed by hand in Affinity', img: 'assets/img/bunriot-book-01.webp', links: [['Full PDF', 'assets/pdf/bun-riot-brand-book.pdf']] },
+    { tag: 'Logo & brand book', name: 'Qabbeh', sub: 'Logo, colours, type, embroidery patterns, Instagram, packaging', img: 'assets/img/qabbeh-book.webp', links: [['English PDF', 'assets/pdf/qabbeh-brand-book.pdf'], ['Arabic PDF', 'assets/pdf/qabbeh-brand-book-arabic.pdf']] },
     { tag: 'Logo & brand book', name: 'eVisa Dubai', sub: 'Logo, colours, typography, graphic system, applications', img: 'assets/img/evisa-dubai.jpg', links: [['Full PDF', gd('1n6VmDOjKgDJo2Zwoe1r6UMnhSk2H4OdQ')]] },
     { tag: 'Logo & brand book', name: 'EKARAJ', sub: 'Logo, colours, typography, photography, voice and tone', img: 'assets/img/ekaraj.jpg', links: [['Full PDF', gd('1wChyrJTFQzotsrEVtj_hr0-HQ1Sb8D2V')]] },
     { tag: 'Logo concepts', name: 'One of One', sub: 'Four logo concepts, then a second round', img: 'assets/img/one-of-one.jpg', links: [['Full PDF', gd('1K4aMKpzOTH-Q15ne2j-Peo9zV_tOBwbx')]] },
-    { tag: 'Logo exploration', name: 'Ayrax.io', sub: 'Ten logomarks across colour palettes', img: 'assets/img/ayrax-io.jpg', links: [['Full PDF', gd('1uq_mA9EXjq1ZvhyViDJ0If3q1uxOAZ7b')]] },
     { tag: 'Packaging', name: 'Vitella', sub: 'Print-ready box designs for four products', img: 'assets/img/vitella.jpg', links: [['Full PDF', gd('1_7mMOk5l-kzqEz_PJxIMcZZbHB1650B6')]] },
     { tag: 'Company profile', name: 'Raizn', sub: 'Seventeen-page company profile design', img: 'assets/img/raizn-company-profile.jpg', links: [['Full PDF', gd('1nawaJEQ3ZX8L_UkusX5Kmm2oIRAnP-NN')]] },
     { tag: 'Brand book', name: 'Banqy', sub: 'Logo, brand system and identity files', img: 'assets/img/banqy-brand.jpg', links: [['Brand kit', gd('1IGLRPI80RJMFOJNV4Rg4jzI8M_dWcSI3')], ['Identity', gd('1rG7oYmS08M6PoaWRKxfJBMfYGPq4yFv1')]] }
@@ -49,6 +51,8 @@
 
   var REELS = [
     { src: 'bunriot-1', title: 'The burger is the riot', brand: 'Bun Riot' },
+    { src: 'qabbeh-1', title: 'She wears her homeland', brand: 'Qabbeh' },
+    { src: 'qabbeh-2', title: 'Stitch by stitch', brand: 'Qabbeh' },
     { src: 'juice-mango', title: 'From nature\'s finest mangoes', brand: 'Crescent Juice' },
     { src: 'bunriot-2', title: 'Good food, bad manners', brand: 'Bun Riot' },
     { src: 'reel-b', title: 'First order offer', brand: 'Just Loofah' },
