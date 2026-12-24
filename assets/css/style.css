@@ -222,7 +222,7 @@ section { position: relative; }
 .case.qabbeh .case-media { background: #17100F; }
 .case.qabbeh .case-media .pattern { background: url(../img/qabbeh-pattern.webp) center/420px; opacity: .45; }
 @media (max-width: 700px) { .case.qabbeh .case-media .pattern { background-size: 240px; } }
-.case.qabbeh h3 .ar { display: block; margin-top: .22em; font: 700 .72em/1.35 "Aref Ruqaa", "Noto Naskh Arabic", "Segoe UI", Tahoma, serif; letter-spacing: 0; color: var(--c-accent); text-align: left; }
+.case.qabbeh .logo-title img { display: block; margin: 6px 0 22px; height: clamp(170px, 24vh, 230px); width: auto; }
 .case.agency88 { --c-bg: #0F1F6B; --c-accent: #4FC3FF; --c-accent-ink: #061036; }
 .case.agency88 .case-media { background: radial-gradient(circle at 30% 30%, #3157E6, #13226F); }
 .case.juice { --c-bg: #FFB21F; --c-text: #3A1D00; --c-accent: #2F7A25; --c-accent-ink: #fff; }
